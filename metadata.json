@@ -1,0 +1,8 @@
+{
+  "name": "SafeBallot E-Voting System",
+  "description": "Secure biometric voting system featuring citizen verification via Aadhaar, Voter ID, Iris Scan, and Fingerprint validation.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
